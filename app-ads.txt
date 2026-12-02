@@ -1,0 +1,5 @@
+# app-ads.txt de Sapremo : déclare le compte AdMob autorisé à vendre les pubs
+# de l'appli. AVANT LA PUBLICATION DU SITE : remplacer pub-XXXXXXXXXXXXXXXX par
+# l'identifiant d'éditeur du compte AdMob (AdMob > Paramètres > Informations
+# sur le compte), puis retirer le « # » au début de la ligne ci-dessous.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
