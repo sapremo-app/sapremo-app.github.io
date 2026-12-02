@@ -12,137 +12,183 @@
   <header>
     <a class="marque" href="../">SAPREMO</a>
     <h1>Politique de confidentialité</h1>
-    <p class="maj">Dernière mise à jour : 4 novembre 2026</p>
+    <p class="maj">Dernière mise à jour :
+    <span class="a-completer">[date de mise en ligne]</span></p>
   </header>
 
   <p>Sapremo est un jeu de quiz pour Android. Cette page explique quelles
   données l'application utilise, pourquoi, qui y a accès et comment les faire
   supprimer. En résumé : <strong>nous gardons seulement ce qu'il faut pour
-  sauvegarder ta partie et compter les points de ton monde dans la course
-  entre mondes. Il n'y a pas de publicité,
-  pas d'outil de mesure d'audience, et nous ne vendons aucune donnée.</strong></p>
+  sauvegarder ta partie. Le jeu est gratuit et financé par des publicités que
+  tu choisis de regarder, fournies par Google AdMob. Nous n'avons pas d'outil
+  de mesure d'audience et nous ne vendons aucune donnée.</strong></p>
 
   <section>
     <h2>1. Qui est responsable de tes données</h2>
     <p>Le responsable du traitement est
     <span class="a-completer">[ÉDITEUR À COMPLÉTER]</span>, éditeur de
-    l'application Sapremo.</p>
-    <p>Contact pour toute question ou demande :
+    l'application Sapremo. Contact pour toute question ou demande :
     <a href="mailto:sapremo.app@gmail.com">sapremo.app@gmail.com</a>.</p>
   </section>
 
   <section>
     <h2>2. Les données que nous utilisons</h2>
-    <table>
-      <tr><th>Donnée</th><th>D'où elle vient</th><th>À quoi elle sert</th></tr>
-      <tr>
-        <td>Adresse e-mail</td>
-        <td>Toi, ou ton compte Google si tu choisis « Continuer avec Google »</td>
-        <td>Identifier ton compte et te permettre de te reconnecter.
-        L'inscription par e-mail envoie aussi un message de confirmation.</td>
-      </tr>
-      <tr>
-        <td>Mot de passe (connexion par e-mail)</td>
-        <td>Toi</td>
-        <td>Te connecter. Il est stocké chiffré (haché) par notre service
-        d'authentification : personne ne peut le lire, pas même nous.</td>
-      </tr>
-      <tr>
-        <td>Informations de ton compte Google : identifiant Google et, selon
-        ton compte, ton nom et ta photo de profil</td>
-        <td>Google, au moment de la connexion</td>
-        <td>Transmises par Google avec la connexion, et conservées avec ton
-        compte par le service d'authentification. L'application ne les
-        affiche pas et ne s'en sert pas : ton nom dans le jeu est le pseudo
-        que tu choisis.</td>
-      </tr>
-      <tr>
-        <td>Profil de jeu : pseudo, monde, avatar (choisi parmi des
-        illustrations du jeu), cadre, bannière et fond de profil</td>
-        <td>Toi</td>
-        <td>Te représenter dans le jeu.</td>
-      </tr>
-      <tr>
-        <td>Progression : points, pièces du jeu, objets obtenus, nombre de
-        parties et de bonnes réponses, séries de jours joués</td>
-        <td>Tes parties</td>
-        <td>Sauvegarder ta progression d'un appareil à l'autre et calculer
-        la course entre mondes.</td>
-      </tr>
-      <tr>
-        <td>Historique de jeu : parties jouées (mode, score, date), questions
-        vues et réussies ou non, défis du jour commencés, cadeaux reçus</td>
-        <td>Tes parties</td>
-        <td>Éviter de te reposer les mêmes questions, te proposer de réviser
-        tes erreurs, vérifier les scores côté serveur (anti-triche) et ne
-        donner chaque cadeau qu'une fois.</td>
-      </tr>
-      <tr>
-        <td>Réglages et copie locale de ta progression</td>
-        <td>L'application</td>
-        <td>Enregistrés <strong>uniquement sur ton téléphone</strong> : son
-        et musique activés ou non, et une copie de ta partie pour jouer sans
-        connexion.</td>
-      </tr>
+    <!-- Sur téléphone, chaque ligne devient une fiche : le titre de chaque
+         colonne (data-label) s'affiche au-dessus de sa valeur. -->
+    <table class="fiches">
+      <thead>
+        <tr><th>Donnée</th><th>D'où elle vient</th><th>À quoi elle sert</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Donnée">Adresse e-mail</td>
+          <td data-label="D'où elle vient">Toi, ou ton compte Google si tu
+          choisis « Continuer avec Google »</td>
+          <td data-label="À quoi elle sert">Identifier ton compte et te
+          permettre de te reconnecter. L'inscription par e-mail envoie aussi
+          un message de confirmation.</td>
+        </tr>
+        <tr>
+          <td data-label="Donnée">Mot de passe (connexion par e-mail)</td>
+          <td data-label="D'où elle vient">Toi</td>
+          <td data-label="À quoi elle sert">Te connecter. Il est stocké
+          chiffré (haché) par notre service d'authentification : personne ne
+          peut le lire, pas même nous.</td>
+        </tr>
+        <tr>
+          <td data-label="Donnée">Informations de ton compte Google :
+          identifiant Google et, selon ton compte, ton nom et ta photo de
+          profil</td>
+          <td data-label="D'où elle vient">Google, au moment de la
+          connexion</td>
+          <td data-label="À quoi elle sert">Transmises par Google avec la
+          connexion, et conservées avec ton compte par le service
+          d'authentification. L'application ne les affiche pas et ne s'en
+          sert pas : ton nom dans le jeu est le pseudo que tu choisis.</td>
+        </tr>
+        <tr>
+          <td data-label="Donnée">Profil de jeu : pseudo, monde, avatar
+          (choisi parmi des illustrations du jeu)</td>
+          <td data-label="D'où elle vient">Toi</td>
+          <td data-label="À quoi elle sert">Te représenter dans le jeu.</td>
+        </tr>
+        <tr>
+          <td data-label="Donnée">Progression : points, nombre de parties et
+          de bonnes réponses, séries de jours joués</td>
+          <td data-label="D'où elle vient">Tes parties</td>
+          <td data-label="À quoi elle sert">Sauvegarder ta progression d'un
+          appareil à l'autre, et compter les points de chaque monde pour une
+          future course entre mondes.</td>
+        </tr>
+        <tr>
+          <td data-label="Donnée">Historique de jeu : parties jouées (mode,
+          score, date), questions vues et réussies ou non, défis du jour
+          commencés, gains doublés par une pub</td>
+          <td data-label="D'où elle vient">Tes parties</td>
+          <td data-label="À quoi elle sert">Éviter de te reposer les mêmes
+          questions, te proposer de réviser tes erreurs, et vérifier les
+          scores et les doublements côté serveur (anti-triche).</td>
+        </tr>
+        <tr>
+          <td data-label="Donnée"><strong>Confirmation de pub
+          regardée</strong> : la partie concernée et l'heure</td>
+          <td data-label="D'où elle vient">Google AdMob, qui la transmet
+          directement à notre serveur</td>
+          <td data-label="À quoi elle sert">Vérifier que la pub a bien été
+          regardée avant de doubler tes gains, une seule fois par partie.</td>
+        </tr>
+        <tr>
+          <td data-label="Donnée"><strong>Données publicitaires</strong> :
+          identifiant publicitaire de ton téléphone, adresse IP, informations
+          techniques (modèle, système, langue), interactions avec les
+          pubs</td>
+          <td data-label="D'où elle vient">Ton téléphone, collectées
+          directement par Google AdMob</td>
+          <td data-label="À quoi elle sert">Afficher les pubs que tu
+          demandes, les mesurer et lutter contre la fraude. Elles servent à
+          des pubs personnalisées seulement si tu l'acceptes.</td>
+        </tr>
+        <tr>
+          <td data-label="Donnée">Réglages et copie locale de ta
+          progression</td>
+          <td data-label="D'où elle vient">L'application</td>
+          <td data-label="À quoi elle sert">Enregistrés uniquement sur ton
+          téléphone : son et musique activés ou non, et une copie de ta partie
+          pour jouer sans connexion.</td>
+        </tr>
+      </tbody>
     </table>
     <p>Nous ne collectons ni ta position, ni tes contacts, ni tes photos, ni
-    ton micro. Nous n'utilisons pas d'identifiant publicitaire et aucun outil
-    de mesure d'audience ou de suivi.</p>
+    ton micro. Nous n'utilisons aucun outil de mesure d'audience. Nous ne
+    lisons pas nous-mêmes ton identifiant publicitaire : seul Google AdMob
+    s'en sert.</p>
   </section>
 
   <section>
-    <h2>3. Ce que voient les autres joueurs</h2>
-    <p>Dans l'application, les autres joueurs ne voient ni ton pseudo ni ton
-    avatar : la course entre mondes n'affiche que le total de points de
-    chaque monde, sans aucun nom. Ton <strong>pseudo</strong>, ton
-    <strong>avatar</strong>, ton <strong>monde</strong> et tes
-    <strong>points</strong> restent enregistrés dans une liste de profils
-    prévue pour de futurs classements, lisible par les comptes connectés. Ton
-    adresse e-mail et
-    les informations de ton compte Google ne sont jamais montrées à
-    personne.</p>
+    <h2>3. La publicité</h2>
+    <p>Aucune pub ne s'affiche sans que tu l'aies demandée. À la fin d'une
+    partie, tu peux choisir de regarder une pub pour doubler tes gains. Il n'y
+    a ni bannière ni pub imposée.</p>
+    <p>En Europe, au premier lancement, Google te demande ton accord pour les
+    pubs personnalisées. Si tu refuses, les pubs restent possibles mais ne sont
+    pas personnalisées. Tu peux changer d'avis à tout moment : Profil →
+    Réglages → Choix de confidentialité. Tu peux aussi réinitialiser ou
+    supprimer ton identifiant publicitaire dans les réglages de ton
+    téléphone.</p>
+    <p>Pour en savoir plus sur la façon dont Google utilise ces données :
+    <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
   </section>
 
   <section>
-    <h2>4. Pourquoi nous avons le droit de les utiliser</h2>
+    <h2>4. Ce que voient les autres joueurs</h2>
+    <p>Aujourd'hui, les autres joueurs ne voient rien de toi : ni pseudo, ni
+    avatar, ni points. Ton pseudo, ton avatar, ton monde et tes points sont
+    conservés en vue de futurs classements. Nous mettrons cette page à jour
+    avant de les afficher. Ton adresse e-mail et les informations de ton
+    compte Google ne sont jamais montrées à personne.</p>
+  </section>
+
+  <section>
+    <h2>5. Pourquoi nous avons le droit de les utiliser</h2>
     <ul>
-      <li><strong>Pour te fournir le jeu</strong> (exécution des conditions
-      d'utilisation) : compte, sauvegarde, course entre mondes.</li>
-      <li><strong>Pour protéger le jeu</strong> (intérêt légitime) : vérifier
-      les scores et empêcher la triche, pour que la course entre mondes
-      reste juste.</li>
+      <li>Pour te fournir le jeu (exécution des conditions d'utilisation) :
+      compte, sauvegarde, doublement des gains quand tu le demandes.</li>
+      <li>Pour protéger le jeu (intérêt légitime) : vérifier les scores et
+      les pubs regardées, et empêcher la triche.</li>
+      <li>Avec ton accord (consentement) : les pubs personnalisées. Tu peux
+      retirer cet accord à tout moment.</li>
     </ul>
   </section>
 
   <section>
-    <h2>5. Qui les héberge et qui y a accès</h2>
-    <ul>
-      <li><strong>Supabase</strong> fournit notre base de données et la
-      connexion aux comptes. Les données sont stockées
-      <strong>dans l'Union européenne, à Paris</strong> (région AWS
-      eu-west-3). Supabase Inc. est une société américaine. Si elle doit
-      accéder aux données pour faire fonctionner le service, elle le fait en
-      sous-traitant, dans le cadre des garanties prévues par le RGPD pour les
-      transferts hors de l'UE.</li>
-      <li><strong>Google</strong> intervient seulement si tu choisis
-      « Continuer avec Google », pour vérifier ton identité. Google applique
-      alors sa propre politique de confidentialité.</li>
-    </ul>
+    <h2>6. Qui les héberge et qui y a accès</h2>
+    <p><strong>Supabase</strong> fournit notre base de données et la connexion
+    aux comptes. Les données sont stockées dans l'Union européenne, à Paris
+    (région AWS eu-west-3). Supabase Inc. est une société américaine. Si elle
+    doit accéder aux données pour faire fonctionner le service, elle le fait
+    en sous-traitant, dans le cadre des garanties prévues par le RGPD pour les
+    transferts hors de l'UE.</p>
+    <p><strong>Google</strong> intervient si tu choisis « Continuer avec
+    Google », pour vérifier ton identité, et pour les publicités, avec Google
+    AdMob. Google applique alors sa propre politique de confidentialité.
+    Google peut traiter des données aux États-Unis, dans le cadre du Data
+    Privacy Framework entre l'UE et les États-Unis.</p>
     <p>Nous ne vendons, ne louons et ne partageons tes données avec personne
-    d'autre, et nous ne les utilisons pas pour de la publicité.</p>
+    d'autre.</p>
   </section>
 
   <section>
-    <h2>6. Combien de temps nous les gardons</h2>
+    <h2>7. Combien de temps nous les gardons</h2>
     <p>Tes données sont conservées tant que ton compte existe. Quand tu
     supprimes ton compte, elles sont effacées immédiatement et
-    définitivement : compte, profil, progression, historique, parties et
-    cadeaux. Les copies de sauvegarde techniques de notre hébergeur
-    disparaissent ensuite au fil de leur rotation normale.</p>
+    définitivement : compte, profil, progression, historique et parties. Les
+    copies de sauvegarde techniques de notre hébergeur disparaissent ensuite
+    au fil de leur rotation normale. Les données publicitaires collectées par
+    Google sont conservées selon les règles de Google.</p>
   </section>
 
   <section id="suppression">
-    <h2>7. Supprimer ton compte</h2>
+    <h2>8. Supprimer ton compte</h2>
     <ul>
       <li><strong>Dans l'application</strong> : Profil → Réglages →
       <em>Supprimer mon compte</em>, puis confirme. La suppression est
@@ -158,7 +204,7 @@
   </section>
 
   <section>
-    <h2>8. Tes droits</h2>
+    <h2>9. Tes droits</h2>
     <p>Tu peux demander à accéder à tes données, les corriger, les effacer, en
     recevoir une copie dans un format lisible (portabilité), t'opposer à leur
     utilisation ou la faire limiter. Écris-nous à
@@ -169,28 +215,28 @@
   </section>
 
   <section>
-    <h2>9. Mineurs</h2>
-    <p>Sapremo est ouvert à tous. En France, si tu as moins de 15 ans,
-    l'accord d'un parent ou d'un tuteur est nécessaire pour créer un compte.
+    <h2>10. Âge minimum</h2>
+    <p>Sapremo s'adresse aux personnes de 13 ans et plus. En France, si tu as
+    moins de 15 ans, l'accord d'un parent ou d'un tuteur est nécessaire pour
+    créer un compte, et ton choix sur les publicités se fait avec un parent.
     Un parent peut demander la suppression du compte de son enfant à
     l'adresse de contact.</p>
   </section>
 
   <section>
-    <h2>10. Sécurité</h2>
+    <h2>11. Sécurité</h2>
     <p>Les échanges entre l'application et nos serveurs sont chiffrés
     (HTTPS). Dans la base, des règles d'accès garantissent que chaque joueur
     ne peut lire et modifier que ses propres données. Seul le serveur peut
-    modifier les scores et les pièces.</p>
+    modifier les scores et accorder un doublement.</p>
   </section>
 
   <section>
-    <h2>11. Changements de cette politique</h2>
+    <h2>12. Changements de cette politique</h2>
     <p>Si nous changeons la façon dont nous utilisons tes données, par
-    exemple à l'arrivée de l'abonnement Sapremo+, à venir, ou de publicité,
-    nous mettrons
-    cette page à jour avant le changement. Si le changement est important,
-    nous te préviendrons dans l'application.</p>
+    exemple à l'arrivée de classements entre joueurs, nous mettrons cette page
+    à jour avant le changement. Si le changement est important, nous te
+    préviendrons dans l'application.</p>
   </section>
 
   <footer>

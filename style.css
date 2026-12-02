@@ -69,6 +69,39 @@ th, td {
 }
 th { color: var(--doux); font-weight: 600; }
 
+/* Sur téléphone, trois colonnes sont trop étroites : chaque ligne du tableau
+   devient une fiche, et le titre de chaque colonne (data-label) s'affiche
+   au-dessus de sa valeur. */
+@media (max-width: 640px) {
+  table.fiches, table.fiches tbody, table.fiches tr, table.fiches td {
+    display: block;
+    width: 100%;
+  }
+  table.fiches thead { display: none; }
+  table.fiches tr {
+    border: 1px solid var(--trait);
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+  }
+  table.fiches td {
+    border-bottom: none;
+    padding: 4px 0;
+  }
+  table.fiches td::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--doux);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 2px;
+  }
+  table.fiches td:first-child { font-weight: 700; }
+  table.fiches td:first-child::before { display: none; }
+}
+
 /* Mention à compléter : volontairement impossible à rater. */
 .a-completer {
   background: var(--a-completer-fond);
