@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Address confirmed! · Sapremo</title>
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#1a2b3c">
+  <link rel="icon" href="../../img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body class="accueil">
+<div class="decor" aria-hidden="true"></div>
+<header class="bandeau">
+  <a class="logo" href="../" aria-label="Sapremo, home">
+    <picture>
+      <source srcset="../../img/logo_sapremo.webp" type="image/webp">
+      <img src="../../img/logo_sapremo.png" alt="Sapremo" width="560" height="123">
+    </picture>
+  </a>
+</header>
+<main class="retour-mail">
+  <div id="valide">
+    <div class="pastille" aria-hidden="true">✓</div>
+    <header><h1>Address confirmed!</h1></header>
+    <p>All set: your Sapremo account is ready. <strong>Go back to the app</strong> and sign in with your email and password.</p>
+  </div>
+  <div id="echec" hidden>
+    <div class="pastille attention" aria-hidden="true">!</div>
+    <header><h1>This link no longer works</h1></header>
+    <p>It has expired or was already used. <strong>Go back to the app and try signing in</strong>: your address may already be confirmed. If not, the app will offer to resend the email.</p>
+  </div>
+</main>
+<p class="pied">Sapremo · M2C Studio ·
+<a href="mailto:sapremo.app@gmail.com">sapremo.app@gmail.com</a></p>
+<script>
+  // Supabase ajoute le résultat à l'adresse, après « ? » ou après « # ».
+  var retour = location.search + "&" + location.hash.slice(1);
+  if (/[?&]error(_code)?=/.test(retour)) {
+    document.getElementById("valide").hidden = true;
+    document.getElementById("echec").hidden = false;
+    document.title = "This link no longer works · Sapremo";
+  }
+  // Rien de ce que Supabase a ajouté ne doit rester dans l'historique.
+  history.replaceState(null, "", location.pathname);
+</script>
+</body>
+</html>

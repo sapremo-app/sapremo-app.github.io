@@ -391,6 +391,22 @@ main > footer .prevaut { margin: 10px auto 0; padding: 0; background: none; }
 .liens li:nth-child(2) a { border-left-color: var(--terre); }
 .liens li:nth-child(3) a { border-left-color: var(--feu); }
 
+/* ------------------------------------- retour d'un lien reçu par e-mail */
+
+.retour-mail { max-width: 520px; padding-bottom: 22px; text-align: center; }
+.retour-mail > div > header { padding: 14px 20px 4px; }
+.retour-mail > div > p { margin: 10px 24px 8px; font-size: 1.08rem; }
+.pastille {
+  width: 84px;
+  height: 84px;
+  margin: 28px auto 0;
+  color: #fff;
+  font: 800 48px/84px system-ui, sans-serif;
+  background: var(--terre);
+  border-radius: 50%;
+}
+.pastille.attention { background: var(--feu); }
+
 @media print {
   .decor, .onglets, .pied { display: none; }
   body { background: #fff; }

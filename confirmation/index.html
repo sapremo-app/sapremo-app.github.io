@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adresse confirmée ! · Sapremo</title>
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#1a2b3c">
+  <link rel="icon" href="../img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="accueil">
+<div class="decor" aria-hidden="true"></div>
+<header class="bandeau">
+  <a class="logo" href="../" aria-label="Sapremo, accueil">
+    <picture>
+      <source srcset="../img/logo_sapremo.webp" type="image/webp">
+      <img src="../img/logo_sapremo.png" alt="Sapremo" width="560" height="123">
+    </picture>
+  </a>
+</header>
+<main class="retour-mail">
+  <div id="valide">
+    <div class="pastille" aria-hidden="true">✓</div>
+    <header><h1>Adresse confirmée !</h1></header>
+    <p>C’est validé : ton compte Sapremo est prêt. <strong>Retourne dans l’appli</strong> et connecte-toi avec ton e-mail et ton mot de passe.</p>
+  </div>
+  <div id="echec" hidden>
+    <div class="pastille attention" aria-hidden="true">!</div>
+    <header><h1>Ce lien ne marche plus</h1></header>
+    <p>Il a expiré ou il a déjà servi. <strong>Retourne dans l’appli et essaie de te connecter</strong> : ton adresse est peut-être déjà confirmée. Sinon, l’appli te proposera de renvoyer l’e-mail.</p>
+  </div>
+</main>
+<p class="pied">Sapremo · M2C Studio ·
+<a href="mailto:sapremo.app@gmail.com">sapremo.app@gmail.com</a></p>
+<script>
+  // Supabase ajoute le résultat à l'adresse, après « ? » ou après « # ».
+  var retour = location.search + "&" + location.hash.slice(1);
+  if (/[?&]error(_code)?=/.test(retour)) {
+    document.getElementById("valide").hidden = true;
+    document.getElementById("echec").hidden = false;
+    document.title = "Ce lien ne marche plus · Sapremo";
+  }
+  // Rien de ce que Supabase a ajouté ne doit rester dans l'historique.
+  history.replaceState(null, "", location.pathname);
+</script>
+</body>
+</html>
