@@ -12,5 +12,12 @@ Après une modification de `site/`, commiter dans le dépôt privé, puis :
 (`pages` est le remote `https://github.com/sapremo-app/sapremo-app.github.io.git`.)
 
 URL publiques (les liens de l'app en dépendent, voir `lib/config/liens.dart`) :
-- https://sapremo-app.github.io/confidentialite/
-- https://sapremo-app.github.io/conditions/
+- https://sapremo.app/confidentialite/
+- https://sapremo.app/conditions/
+- https://sapremo.app/en/privacy/
+- https://sapremo.app/en/terms/
+- https://sapremo.app/confirmation/ et https://sapremo.app/en/confirmed/
+
+Le fichier `site/CNAME` porte le domaine : ne pas le supprimer, la publication
+remplace tout le dépôt public et GitHub oublierait sapremo.app. L'ancienne
+adresse https://sapremo-app.github.io/ redirige vers sapremo.app.
